@@ -1,0 +1,54 @@
+# Local Python/runtime environments
+.venv/
+venv/
+.runtime/
+__pycache__/
+*.py[cod]
+
+# Personal application data and credentials
+data/
+secrets/
+credentials*.json
+*.dpapi*
+*.pem
+*.key
+*.p12
+*.pfx
+*.log
+*.lock
+*.tmp
+*.bak
+*.old
+.env
+.env.*
+!.env.example
+
+# Build outputs and local workspaces
+work/
+dist/
+build/
+*.spec
+*.exe
+*.dll
+*.pyd
+*.pkg
+*.toc
+*.whl
+
+# Private reference material and machine-specific launchers
+references/
+*.lnk
+/assets/robot-pet-chibi-front.png
+
+# Editor and Windows noise
+.idea/
+.vscode/
+.vs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+Thumbs.db
+Desktop.ini
