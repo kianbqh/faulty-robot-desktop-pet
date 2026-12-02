@@ -17,6 +17,8 @@
 - `assets/robot-pet-chibi-front-v2.png`：Q 版抱芯角色皮肤；
 - `assets/tower-pet.ico`：基于上述角色外观制作的应用图标。
 
+首页的动作预览 `docs/images/turn-and-switch.gif` 由本项目的 PySide6 桌宠窗口离屏录制，使用上列「Q 版活泼」与「Q 版抱芯」两款既有皮肤。`docs/images/turn-and-switch-still.png` 取自同一次录制。两份预览在空白背景上展示拖动、自动转身与换肤，沿用原角色素材的使用边界。
+
 这些文件基于游戏实机参考图与公开角色资料创作，不是从游戏安装包中提取的原始资源。即使经过重绘、变形、Q 版化或生成式 AI 辅助，它们仍明显基于受保护的角色设计；“由项目制作”不等于项目获得了对底层角色的所有权或再许可权。
 
 私人制作过程中使用过的原始游戏截图和参考图被排除在公开仓库之外，不应通过 Issue、Pull Request、Wiki、Release 或其他仓库附件重新上传。
