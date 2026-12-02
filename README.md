@@ -2,9 +2,18 @@
 
 让一只故障机器人住在桌面角落：拖到喜欢的位置，换一套皮肤，或者点开聊两句。
 
-一个用 Python + PySide6 编写的 Windows 透明桌宠。基础桌宠可独立使用，聊天功能可选接入你自己的 OpenAI API。
+**[下载桌宠源码 ZIP](https://github.com/kianbqh/faulty-robot-desktop-pet/archive/refs/heads/main.zip)** · [安装步骤](#开始使用) · [操作方式](#操作方式) · [English](#english-summary)
 
-[开始使用](#开始使用) · [操作方式](#操作方式) · [对话与本地数据](#对话与本地数据) · [English](#english-summary)
+在 Windows 上准备好 64 位 Python 3.10–3.13，解压后双击 **启动故障机器人.cmd** 即可安装。桌宠可以独立使用，聊天可选接入[你自己的 OpenAI API](#对话与本地数据)。
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/images/turn-and-switch-still.png">
+  <img src="docs/images/turn-and-switch.gif" width="800" alt="Q 版机器人从左侧拖到右侧，松手后转身看向屏幕中央，随后换上正面抱芯皮肤。">
+</picture>
+
+把「Q 版活泼」拖到右边，松手，它会转身朝向中央。最后换上「Q 版抱芯」，它就正面看着你。这 7.2 秒取自程序在空白虚拟屏幕上接收自动拖放、换肤操作时的实际窗口画面。[查看静态分镜](docs/images/turn-and-switch-still.png)
+
+## 选一只陪你
 
 | 经典比例 | Q 版抱芯 | Q 版活泼 |
 | :---: | :---: | :---: |
